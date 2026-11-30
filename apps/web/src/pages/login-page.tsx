@@ -97,7 +97,7 @@ export function LoginPage() {
             </FieldGroup>
           </form>
         </CardContent>
-        {import.meta.env.DEV && (
+        {(import.meta.env.DEV || import.meta.env.VITE_DEMO_LOGIN === "true") && (
           <CardFooter className="flex-col items-start gap-2">
             <p className="text-muted-foreground text-xs">{t("login.demoHint")}</p>
             <div className="flex flex-wrap gap-2">
